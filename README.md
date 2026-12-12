@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/ucla-medschool-resume-template?ref=github)
 
-![UCLA Medschool Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25cc4-4800-75ec-a769-957ea54d1c7c/1796855246750.webp)
+![UCLA Medschool Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25cc4-4800-75ec-a769-957ea54d1c7c/1797063295041.webp)
 
 [Download the sample PDF](ucla-medschool-resume-template.pdf)
 
