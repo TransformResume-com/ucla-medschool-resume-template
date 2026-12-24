@@ -10,6 +10,14 @@
 
 A plain two-page CV for pre-med students and medical school applicants. Name and contact details are centred at the top. Bold capital section titles lead into Education, Honors and Awards, Work and Research Experience, Publications, Posters and Presentations and Student Activities, with dates at the right edge. A second page holds Languages and Skills, Certifications, Memberships and Hobbies. Set in a classic serif on US Letter.
 
+## Who this is for
+
+Students and graduates of UCLA Medschool writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+UCLA Medschool resume template, UCLA Medschool resume, UCLA Medschool CV, US Letter resume template, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
